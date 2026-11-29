@@ -302,3 +302,12 @@ This file records actual workflow-run evidence only. Entries are appended by `sc
 - Commit SHA: 36aee894eb7e7cd1f2ef1153c2d52e014572d471
 - Evidence URL: https://github.com/0816155422/project-workflow-manual/actions/runs/46148164976
 - Note: Scheduled evidence capture; consult linked run for final conclusion.
+
+## 2026-11-29T13:28:32.851Z — scheduled evidence capture
+- Actor: 0816155422
+- Status: Inconclusive
+- Workflow: Generate Append-only Usage and Workflow Evidence
+- Run ID: 46267632672
+- Commit SHA: 991f48fd9636e1fa593f3ab1a2bcd526eeb26b60
+- Evidence URL: https://github.com/0816155422/project-workflow-manual/actions/runs/46267632672
+- Note: Scheduled evidence capture; consult linked run for final conclusion.
