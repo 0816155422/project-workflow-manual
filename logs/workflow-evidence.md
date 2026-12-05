@@ -685,3 +685,12 @@ Only append entries grounded in actual GitHub Actions runs. Each entry must incl
 - Actor: 0816155422
 - Task: scheduled evidence capture
 - Note: Scheduled evidence capture; consult linked run for final conclusion.
+
+## 2026-12-05T13:26:43.708Z — Generate Append-only Usage and Workflow Evidence
+- Status: Inconclusive
+- Run ID: 47525036578
+- Commit SHA: 514f9a9ff9f496f23ce0143d22483a01b42d9d34
+- Evidence URL: https://github.com/0816155422/project-workflow-manual/actions/runs/47525036578
+- Actor: 0816155422
+- Task: scheduled evidence capture
+- Note: Scheduled evidence capture; consult linked run for final conclusion.
