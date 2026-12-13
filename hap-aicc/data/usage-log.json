@@ -496,6 +496,17 @@
       "commitSha": "2fd318a3ddc1e5fbce2faea4513158ee0547310e",
       "evidenceUrl": "https://github.com/0816155422/project-workflow-manual/actions/runs/49018055705",
       "note": "Scheduled evidence capture; consult linked run for final conclusion."
+    },
+    {
+      "timestamp": "2026-12-13T19:11:41.080Z",
+      "actor": "0816155422",
+      "task": "scheduled evidence capture",
+      "status": "Inconclusive",
+      "workflow": "Generate Append-only Usage and Workflow Evidence",
+      "runId": "49151599560",
+      "commitSha": "2eb91339d1b67759f0c98486a1e14edc744d130a",
+      "evidenceUrl": "https://github.com/0816155422/project-workflow-manual/actions/runs/49151599560",
+      "note": "Scheduled evidence capture; consult linked run for final conclusion."
     }
   ]
 }
