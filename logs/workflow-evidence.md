@@ -926,3 +926,19 @@ Only append entries grounded in actual GitHub Actions runs. Each entry must incl
 - observed job result: `completed / success`; step `Run read-only repository operation` concluded `success`. Decoded job log confirms `OPERATION=repository_status`, repository `0816155422/project-workflow-manual`, target branch `main`, and GitHub token permissions `Contents: read` / `Metadata: read`.
 - note: This is runtime evidence for the read-only operation and least-privilege token on the recorded SHA; it does not authorize or prove any write-back.
 - source of evidence: GitHub Actions run metadata, job steps, and decoded job log.
+
+
+## 2026-11-08T11:10:22Z — Deploy HAP/AICC Web Dashboard (latest deployment observed in current Actions window)
+- task_id: `WORKFLOW-MANUAL-THREE-POINT-VERIFICATION`
+- timestamp: `2026-11-08T11:10:22Z`
+- actor: `0816155422` (GitHub Actions run metadata)
+- task: Publish the HAP/AICC static dashboard through the selected Pages workflow
+- status: **Proven — success for the recorded SHA only; current main deployment not proven**
+- workflow: `Deploy HAP/AICC Web Dashboard` (`.github/workflows/deploy-pages.yml`)
+- run ID: `42474562500`
+- commit SHA: `c6403eb4df0f16a45d896f7880da9fe3c5ced5cd`
+- evidence URL: https://github.com/0816155422/project-workflow-manual/actions/runs/42474562500
+- observed job result: `completed / success`; checkout, Pages configuration, validation step, artifact upload, deploy, deployment-evidence artifact upload, and summary steps all concluded `success`.
+- observed page URL: https://0816155422.github.io/project-workflow-manual/
+- note: This is the latest Pages deployment run observed in the latest 100 repository Actions runs; it predates current main and does not prove deployment of current HEAD. No deployment dispatch was performed in the 2026-12-27 verification because the available browser session was not authenticated and no Actions-dispatch connector was exposed.
+- source of evidence: GitHub Actions run metadata, job steps, and decoded deployment job log.
