@@ -883,3 +883,18 @@ Only append entries grounded in actual GitHub Actions runs. Each entry must incl
 - Actor: 0816155422
 - Task: scheduled evidence capture
 - Note: Scheduled evidence capture; consult linked run for final conclusion.
+
+
+## 2026-12-26T20:19:36Z — Repository Validation after Workflow Manual runtime-verification record
+- task_id: `WORKFLOW-MANUAL-THREE-POINT-VERIFICATION`
+- timestamp: `2026-12-26T20:19:36Z`
+- actor: `0816155422` (GitHub Actions run metadata)
+- task: Run the existing Repository Validation workflow on the updated main commit containing the operational Shell Runtime evidence record
+- status: **Proven — success**
+- workflow: `Repository Validation` (`.github/workflows/validate.yml`)
+- run ID: `52003192225`
+- commit SHA: `912d700853d31fe35ced8f76edaea01cf910b932`
+- evidence URL: https://github.com/0816155422/project-workflow-manual/actions/runs/52003192225
+- observed job result: `completed / success`; checkout, MVP structure, repository JSON validation, heuristic credential scan, dashboard HTML structure, and post-checkout cleanup steps all concluded `success`.
+- note: This is actual GitHub Actions runtime evidence for Repository Validation on the recorded SHA. It does not prove API Runner execution or Pages deployment on this SHA. No course-data sync or approval-gated write-back was performed.
+- source of evidence: GitHub Actions run metadata and job-step results.
