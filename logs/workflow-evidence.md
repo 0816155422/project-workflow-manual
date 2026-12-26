@@ -898,3 +898,31 @@ Only append entries grounded in actual GitHub Actions runs. Each entry must incl
 - observed job result: `completed / success`; checkout, MVP structure, repository JSON validation, heuristic credential scan, dashboard HTML structure, and post-checkout cleanup steps all concluded `success`.
 - note: This is actual GitHub Actions runtime evidence for Repository Validation on the recorded SHA. It does not prove API Runner execution or Pages deployment on this SHA. No course-data sync or approval-gated write-back was performed.
 - source of evidence: GitHub Actions run metadata and job-step results.
+
+## 2026-12-26T20:20:41Z — Repository Validation on Workflow Manual main
+- task_id: `WORKFLOW-MANUAL-THREE-POINT-VERIFICATION`
+- timestamp: `2026-12-26T20:20:41Z`
+- actor: `0816155422` (GitHub Actions run metadata)
+- task: Execute the existing Repository Validation workflow after recording the Workflow Manual runtime evidence
+- status: **Proven — success**
+- workflow: `Repository Validation` (`.github/workflows/validate.yml`)
+- run ID: `52003328810`
+- commit SHA: `27360c3e2e4891bf62bd2cb758f71a3ae57fb1ee`
+- evidence URL: https://github.com/0816155422/project-workflow-manual/actions/runs/52003328810
+- observed job result: `completed / success`; checkout, MVP structure, repository JSON validation, heuristic credential scan, dashboard HTML structure, and cleanup steps all concluded `success`.
+- note: This proves Repository Validation for the recorded SHA only. No course-data approval or sync was performed.
+- source of evidence: GitHub Actions run metadata and job-step results.
+
+## 2026-12-26T20:20:41Z — GitHub Actions API Runner (Read Only) on Workflow Manual main
+- task_id: `WORKFLOW-MANUAL-THREE-POINT-VERIFICATION`
+- timestamp: `2026-12-26T20:20:41Z`
+- actor: `0816155422` (GitHub Actions run metadata)
+- task: Execute the read-only API Runner using its default repository-status operation
+- status: **Proven — success**
+- workflow: `GitHub Actions API Runner (Read Only)` (`.github/workflows/api-runner.yml`)
+- run ID: `52003328823`
+- commit SHA: `27360c3e2e4891bf62bd2cb758f71a3ae57fb1ee`
+- evidence URL: https://github.com/0816155422/project-workflow-manual/actions/runs/52003328823
+- observed job result: `completed / success`; step `Run read-only repository operation` concluded `success`. Decoded job log confirms `OPERATION=repository_status`, repository `0816155422/project-workflow-manual`, target branch `main`, and GitHub token permissions `Contents: read` / `Metadata: read`.
+- note: This is runtime evidence for the read-only operation and least-privilege token on the recorded SHA; it does not authorize or prove any write-back.
+- source of evidence: GitHub Actions run metadata, job steps, and decoded job log.
